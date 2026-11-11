@@ -4,6 +4,10 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 
 [cascodigital.com.br](https://cascodigital.com.br)
 
+[![Casco Digital Open Source Overview](overview.gif)](https://cascodigital.github.io/overview.html)
+
+<sub>▶ <a href="https://cascodigital.github.io/overview.html"><strong>Watch the 20-second 1080p overview with sound</strong></a> &bull; Built using <a href="https://github.com/latent-spaces/brag">latent-spaces/brag</a>.</sub>
+
 ## Focus areas
 
 - **Microsoft 365 and Exchange Online:** mail flow forensics, inbox rule auditing, archiving and MRM, shared mailbox administration
@@ -16,8 +20,6 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 **[m365-admin-toolkit](https://github.com/cascodigital/m365-admin-toolkit)**: PowerShell scripts for the gaps the admin portals leave open. It correlates trace and quarantine data by MessageId, finds inbox rules that never run, diagnoses mailboxes whose archive is not freeing space, and resets Teams or the new Outlook with a plan-then-apply step. Scripts that change state simulate first by default.
 
 **[m365-report](https://github.com/cascodigital/m365-report)**: a monthly health and security report for each Microsoft 365 tenant, built on Graph REST with app-only authentication. It never shows a number it did not measure.
-
-<a href="https://github.com/cascodigital/bananaphone"><img src="https://raw.githubusercontent.com/cascodigital/bananaphone/main/docs/screenshots/dictate-coach.png" alt="BananaPhone dictating with the language coach" width="640"></a>
 
 **[BananaPhone](https://github.com/cascodigital/bananaphone)**: desktop dictation for IT support. It turns speech in Portuguese, Spanish or English into polished text and Jira notes, and coaches the language you are still learning. Runs on cloud models or fully offline with Ollama and Whisper.
 
