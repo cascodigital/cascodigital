@@ -17,6 +17,8 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 
 ## Featured
 
+**[skippy](https://github.com/cascodigital/skippy)**: architecture notes for the self-hosted home automation and AI operations platform that most of these repositories came from. Six layers from hardware to AI agents, how they depend on each other, and case studies of failures that were measured and fixed at the source.
+
 **[m365-admin-toolkit](https://github.com/cascodigital/m365-admin-toolkit)**: PowerShell scripts for the gaps the admin portals leave open. It correlates trace and quarantine data by MessageId, finds inbox rules that never run, diagnoses mailboxes whose archive is not freeing space, and resets Teams or the new Outlook with a plan-then-apply step. Scripts that change state simulate first by default.
 
 **[m365-report](https://github.com/cascodigital/m365-report)**: a monthly health and security report for each Microsoft 365 tenant, built on Graph REST with app-only authentication. It never shows a number it did not measure.
@@ -39,6 +41,7 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 
 | Repo | What it does |
 |---|---|
+| [skippy](https://github.com/cascodigital/skippy) | Architecture notes and case studies for the self-hosted platform behind these repositories |
 | [cockpit](https://github.com/cascodigital/cockpit) | Self-hosted search, daily LLM audit and memory injection for Claude Code, Codex and Gemini CLI sessions |
 | [whatsapp-mcp-server](https://github.com/cascodigital/whatsapp-mcp-server) | Local WhatsApp message collector exposed to LLM clients as an MCP server |
 | [rolo](https://github.com/cascodigital/rolo) | Taste profile from ListenBrainz history that an AI agent uses to build YouTube Music playlists |
