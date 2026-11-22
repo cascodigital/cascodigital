@@ -49,9 +49,16 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 |---|---|
 | [kittlerverse](https://github.com/cascodigital/kittlerverse) | Docker hosts rendered as an interactive galaxy with live telemetry and controls |
 | [subtitle-auto-translator](https://github.com/cascodigital/subtitle-auto-translator) | Batch subtitle translation for MKV libraries with Gemini and LibreTranslate |
+| [skippy-tv](https://github.com/cascodigital/skippy-tv) | Android TV home screen with Plex and Home Assistant cards, live camera and house controls |
 | [kitchen-cast](https://github.com/cascodigital/kitchen-cast) | Home Assistant and Chromecast kitchen display |
 | [b3-portfolio-dashboard](https://github.com/cascodigital/b3-portfolio-dashboard) | B3 stock portfolio dashboard for a TV kiosk |
 | [hardmob-monitor](https://github.com/cascodigital/hardmob-monitor) | Token-protected RSS feed of new threads in a deals forum |
+
+### Other
+
+| Repo | What it does |
+|---|---|
+| [aurora-sweep-watchface](https://github.com/cascodigital/aurora-sweep-watchface) | Animated Wear OS watch face with a day/night cycle |
 
 ### Company
 
