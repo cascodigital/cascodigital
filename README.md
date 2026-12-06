@@ -23,6 +23,8 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 
 **[m365-report](https://github.com/cascodigital/m365-report)**: a monthly health and security report for each Microsoft 365 tenant, built on Graph REST with app-only authentication. It never shows a number it did not measure.
 
+**[groupie](https://github.com/cascodigital/groupie)**: a Zune-inspired now playing screen for your TV. Your album covers drift as a mosaic and dive into the artist when a song starts, with big photos, a colour wash and one line of real trivia at a time, all from open data. One HTML page, [try it in the browser](https://cascodigital.github.io/groupie/).
+
 **[BananaPhone](https://github.com/cascodigital/bananaphone)**: desktop dictation for IT support. It turns speech in Portuguese, Spanish or English into polished text and Jira notes, and coaches the language you are still learning. Runs on cloud models or fully offline with Ollama and Whisper.
 
 ## Repositories
@@ -53,6 +55,7 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 | [kittlerverse](https://github.com/cascodigital/kittlerverse) | Docker hosts rendered as an interactive galaxy with live telemetry and controls |
 | [subtitle-auto-translator](https://github.com/cascodigital/subtitle-auto-translator) | Batch subtitle translation for MKV libraries with Gemini and LibreTranslate |
 | [skippy-tv](https://github.com/cascodigital/skippy-tv) | Android TV home screen with Plex and Home Assistant cards, live camera and house controls |
+| [groupie](https://github.com/cascodigital/groupie) | Zune-inspired now playing screen for a TV, from ListenBrainz and open data |
 | [kitchen-cast](https://github.com/cascodigital/kitchen-cast) | Home Assistant and Chromecast kitchen display |
 | [b3-portfolio-dashboard](https://github.com/cascodigital/b3-portfolio-dashboard) | B3 stock portfolio dashboard for a TV kiosk |
 | [hardmob-monitor](https://github.com/cascodigital/hardmob-monitor) | Token-protected RSS feed of new threads in a deals forum |
@@ -70,3 +73,7 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 | [cascodigital-site-2026](https://github.com/cascodigital/cascodigital-site-2026) | Casco Digital website and remote support page on Cloudflare Pages |
 
 All projects are MIT licensed unless noted.
+
+If something here saved you time, you can [buy me a coffee](https://ko-fi.com/cascodigital). Entirely optional.
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/cascodigital)
