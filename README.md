@@ -1,31 +1,55 @@
 # Casco Digital
 
-Microsoft 365 and infrastructure engineer working in IT since 2012, based in Porto Alegre, Brazil. Casco Digital, founded in 2025, is my managed IT services company. This account holds the tools I built for that work: PowerShell for Microsoft 365 and Exchange Online, security reporting for small-business clients, and self-hosted automation.
+Microsoft 365 and infrastructure engineer working in IT since 2012, based in Porto Alegre, Brazil. Casco Digital, founded in 2025, is my managed IT services company. This account holds the tools I built for that work: PowerShell for Microsoft 365 and Exchange Online, security reporting for small-business clients, and the self-hosted platform at home where most of the rest started.
 
 [cascodigital.com.br](https://cascodigital.com.br)
 
-[![Casco Digital Open Source Overview](overview.gif)](https://cascodigital.github.io/overview.html)
+[![groupie: the album mosaic dives into the artist when a song starts](media/groupie-dive.webp)](https://github.com/cascodigital/groupie)
 
-<sub>▶ <a href="https://cascodigital.github.io/overview.html"><strong>Watch the 20-second 1080p overview with sound</strong></a> &bull; Built using <a href="https://github.com/latent-spaces/brag">latent-spaces/brag</a>.</sub>
+<sub><b><a href="https://github.com/cascodigital/groupie">groupie</a></b>: a Zune-inspired now playing screen for the TV. When a song starts, the album mosaic dives into the artist, with a colour wash, the play count and real facts from open data. One HTML page, <a href="https://cascodigital.github.io/groupie/">try it in the browser</a>.</sub>
 
-## Focus areas
+## What it looks like
 
-- **Microsoft 365 and Exchange Online:** mail flow forensics, inbox rule auditing, archiving and MRM, shared mailbox administration
-- **Identity and security:** Entra ID, MFA coverage, Secure Score, SPF/DMARC posture
-- **Automation:** PowerShell 7, Microsoft Graph REST, Python, Bash, n8n
-- **Self-hosted infrastructure:** Docker, Home Assistant, Linux servers, local LLM tooling
+Real screens from projects in daily use.
+
+<table>
+<tr>
+<td colspan="2"><a href="https://github.com/cascodigital/skippy-tv"><img src="media/skippy-tv-home.jpg" alt="skippy-tv home screen with live climate, camera, solar energy and Plex cards"></a><br><sub><b><a href="https://github.com/cascodigital/skippy-tv">skippy-tv</a></b>: Android TV home screen wired to Home Assistant and Plex. Live cards for climate, the street camera and solar generation; each one opens its own page (weather with rain radar, energy with today's curve and the last 7 days).</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/cascodigital/skippy-tv"><img src="media/skippy-tv-weather.jpg" alt="skippy-tv weather page with rain radar and 24-hour forecast"></a><br><sub><b>skippy-tv weather page.</b> Current conditions, animated rain radar, the next 24 hours with rain chance and 6 days.</sub></td>
+<td width="50%"><a href="https://github.com/cascodigital/skippy-tv/blob/main/docs/VIDAA.md"><img src="media/skippy-tv-photo-frame.jpg" alt="Hisense TV at native 4K as a photo frame with camera and solar data"></a><br><sub><b>skippy-tv on a Hisense TV.</b> Native 4K photo frame with the street camera and solar data; the TV still works as a normal smart TV.</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/cascodigital/bananaphone"><img src="media/bananaphone.jpg" alt="BananaPhone dictating in English with the language coach"></a><br><sub><b><a href="https://github.com/cascodigital/bananaphone">BananaPhone 4</a></b>: speech in Portuguese, Spanish or English turned into polished text and Jira notes, with a language coach.</sub></td>
+<td width="50%"><a href="https://github.com/cascodigital/kittlerverse"><img src="media/kittlerverse.jpg" alt="Docker hosts rendered as a galaxy with live container telemetry"></a><br><sub><b><a href="https://github.com/cascodigital/kittlerverse">kittlerverse</a></b>: two Docker hosts rendered as a galaxy, with live CPU, memory, restarts, alerts and controls.</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/cascodigital/cockpit"><img src="media/cockpit.jpg" alt="Session archive with the daily audit dashboard"></a><br><sub><b><a href="https://github.com/cascodigital/cockpit">cockpit</a></b>: every Claude Code, Codex and Gemini CLI session from several machines, searchable, with a nightly audit and memory fed back into the next session.</sub></td>
+<td width="50%" align="center"><a href="https://github.com/cascodigital/aurora-sweep-watchface"><img src="media/watch.jpg" alt="Wear OS watch face through the day: sunrise, noon, dusk and night"></a><br><sub><b><a href="https://github.com/cascodigital/aurora-sweep-watchface">aurora-sweep-watchface</a></b>: Wear OS face that follows the real sun, weather and season.</sub></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://cascodigital.com.br"><img src="media/casco-site.jpg" alt="Casco Digital website home page"></a><br><sub><b><a href="https://github.com/cascodigital/cascodigital-site">cascodigital-site</a></b>: the company site, static HTML/CSS/JS on Cloudflare Pages.</sub></td>
+<td width="50%"><a href="https://cascodigital.com.br/diagnostico"><img src="media/casco-diagnostico.jpg" alt="Free email security check on the Casco Digital site"></a><br><sub><b><a href="https://github.com/cascodigital/the-guardian">the-guardian</a></b>: free SPF, DMARC and MX check for any domain, running <a href="https://cascodigital.com.br/diagnostico">live on the site</a>.</sub></td>
+</tr>
+<tr>
+<td colspan="2"><a href="https://github.com/cascodigital/skippy#what-it-looks-like"><img src="media/travel-map.jpg" alt="Travel photo map: photo clusters over Europe and the same map zoomed into one city"></a><br><sub><b>Travel photo map</b> (part of <a href="https://github.com/cascodigital/skippy">skippy</a>): every photo from past trips on one map. Clicking a cluster flies into it and the labels step down from destination to city to street.</sub></td>
+</tr>
+</table>
 
 ## Featured
 
-**[skippy](https://github.com/cascodigital/skippy)**: architecture notes for the self-hosted home automation and AI operations platform that most of these repositories came from. Six layers from hardware to AI agents, how they depend on each other, and case studies of failures that were measured and fixed at the source.
+**[groupie](https://github.com/cascodigital/groupie)**: the now playing screen at the top. Album covers from ListenBrainz, artist photos and one line of real trivia at a time, all from free and open sources. No install: one HTML page, with an optional companion for instant detection and player controls.
+
+**[skippy-tv](https://github.com/cascodigital/skippy-tv)**: the TV home screen above. Server-rendered Home Assistant and Plex cards, a camera player with about 1 s latency on weak boxes (hand-written MPEG-TS demuxer feeding hardware decode), and the same home served as a 4K web page on Hisense VIDAA sets. Everything house-specific lives in one `house.json`.
 
 **[m365-admin-toolkit](https://github.com/cascodigital/m365-admin-toolkit)**: PowerShell scripts for the gaps the admin portals leave open. It correlates trace and quarantine data by MessageId, finds inbox rules that never run, diagnoses mailboxes whose archive is not freeing space, and resets Teams or the new Outlook with a plan-then-apply step. Scripts that change state simulate first by default.
 
 **[m365-report](https://github.com/cascodigital/m365-report)**: a monthly health and security report for each Microsoft 365 tenant, built on Graph REST with app-only authentication. It never shows a number it did not measure.
 
-**[groupie](https://github.com/cascodigital/groupie)**: a Zune-inspired now playing screen for your TV. Your album covers drift as a mosaic and dive into the artist when a song starts, with big photos, a colour wash and one line of real trivia at a time, all from open data. One HTML page, [try it in the browser](https://cascodigital.github.io/groupie/).
+**[BananaPhone](https://github.com/cascodigital/bananaphone)**: desktop dictation for IT support. Speech in three languages becomes polished text and Jira notes, with a coach for the language you are still learning. Runs on cloud models or fully offline with Ollama and Whisper.
 
-**[BananaPhone](https://github.com/cascodigital/bananaphone)**: desktop dictation for IT support. It turns speech in Portuguese, Spanish or English into polished text and Jira notes, and coaches the language you are still learning. Runs on cloud models or fully offline with Ollama and Whisper.
+**[skippy](https://github.com/cascodigital/skippy)**: architecture notes for the self-hosted home automation and AI operations platform behind most of these repositories. Six layers from hardware to AI agents, and case studies of failures that were measured and fixed at the source.
 
 ## Repositories
 
@@ -48,29 +72,24 @@ Microsoft 365 and infrastructure engineer working in IT since 2012, based in Por
 | [whatsapp-mcp-server](https://github.com/cascodigital/whatsapp-mcp-server) | Local WhatsApp message collector exposed to LLM clients as an MCP server |
 | [rolo](https://github.com/cascodigital/rolo) | Taste profile from ListenBrainz history that an AI agent uses to build YouTube Music playlists |
 
-### Self-hosted and home automation
+### Screens, home automation and self-hosting
 
 | Repo | What it does |
 |---|---|
-| [kittlerverse](https://github.com/cascodigital/kittlerverse) | Docker hosts rendered as an interactive galaxy with live telemetry and controls |
-| [subtitle-auto-translator](https://github.com/cascodigital/subtitle-auto-translator) | Batch subtitle translation for MKV libraries with Gemini and LibreTranslate |
-| [skippy-tv](https://github.com/cascodigital/skippy-tv) | Android TV home screen with Plex and Home Assistant cards, live camera and house controls |
+| [skippy-tv](https://github.com/cascodigital/skippy-tv) | Android TV, Fire TV and Hisense VIDAA home screen with Home Assistant, Plex, live camera and solar energy |
 | [groupie](https://github.com/cascodigital/groupie) | Zune-inspired now playing screen for a TV, from ListenBrainz and open data |
+| [kittlerverse](https://github.com/cascodigital/kittlerverse) | Docker hosts rendered as an interactive galaxy with live telemetry and controls |
+| [aurora-sweep-watchface](https://github.com/cascodigital/aurora-sweep-watchface) | Wear OS watch face that follows the real sun, weather and season |
+| [subtitle-auto-translator](https://github.com/cascodigital/subtitle-auto-translator) | Batch subtitle translation for MKV libraries with Gemini and LibreTranslate |
 | [kitchen-cast](https://github.com/cascodigital/kitchen-cast) | Home Assistant and Chromecast kitchen display |
 | [b3-portfolio-dashboard](https://github.com/cascodigital/b3-portfolio-dashboard) | B3 stock portfolio dashboard for a TV kiosk |
 | [hardmob-monitor](https://github.com/cascodigital/hardmob-monitor) | Token-protected RSS feed of new threads in a deals forum |
-
-### Other
-
-| Repo | What it does |
-|---|---|
-| [aurora-sweep-watchface](https://github.com/cascodigital/aurora-sweep-watchface) | Animated Wear OS watch face with a day/night cycle |
 
 ### Company
 
 | Repo | What it does |
 |---|---|
-| [cascodigital-site-2026](https://github.com/cascodigital/cascodigital-site-2026) | Casco Digital website and remote support page on Cloudflare Pages |
+| [cascodigital-site](https://github.com/cascodigital/cascodigital-site) | Casco Digital website and remote support page on Cloudflare Pages |
 
 All projects are MIT licensed unless noted.
 
