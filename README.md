@@ -14,11 +14,11 @@ Real screens from projects in daily use.
 
 <table>
 <tr>
-<td colspan="2"><a href="https://github.com/cascodigital/skippy-tv"><img src="media/skippy-tv-home.jpg" alt="skippy-tv home screen with live climate, camera, solar energy and Plex cards"></a><br><sub><b><a href="https://github.com/cascodigital/skippy-tv">skippy-tv</a></b>: Android TV home screen wired to Home Assistant and Plex. Live cards for climate, the street camera and solar generation; each one opens its own page (weather with rain radar, energy with today's curve and the last 7 days).</sub></td>
+<td colspan="2"><a href="https://github.com/cascodigital/skippy-tv"><img src="media/skippy-tv-central.jpg" alt="Skippy Central: Plex home with continue watching and YouTube Watch later"></a><br><sub><b><a href="https://github.com/cascodigital/skippy-tv">skippy-tv 2.0</a></b>: Skippy Central, a TV launcher that browses the Plex library and the YouTube account in one place (continue watching, next episodes, Watch later, search across both) and hands playback to the official app with one OK.</sub></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/cascodigital/skippy-tv"><img src="media/skippy-tv-weather.jpg" alt="skippy-tv weather page with rain radar and 24-hour forecast"></a><br><sub><b>skippy-tv weather page.</b> Current conditions, animated rain radar, the next 24 hours with rain chance and 6 days.</sub></td>
-<td width="50%"><a href="https://github.com/cascodigital/skippy-tv/blob/main/docs/VIDAA.md"><img src="media/skippy-tv-photo-frame.jpg" alt="Hisense TV at native 4K as a photo frame with camera and solar data"></a><br><sub><b>skippy-tv on a Hisense TV.</b> Native 4K photo frame with the street camera and solar data; the TV still works as a normal smart TV.</sub></td>
+<td width="50%"><a href="https://github.com/cascodigital/skippy-tv"><img src="media/skippy-tv-house.jpg" alt="House screen with camera, live solar and grid power, lights, doors and per-device consumption"></a><br><sub><b>skippy-tv House screen.</b> Camera, live solar and grid power, lights, doors and who is using the electricity, from Home Assistant.</sub></td>
+<td width="50%"><a href="https://github.com/cascodigital/skippy-tv"><img src="media/skippy-tv-movies.jpg" alt="All movies of the Plex library on one screen"></a><br><sub><b>skippy-tv movies.</b> The whole Plex movie library on one screen, with filters and the trailer playing behind the focused title.</sub></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/cascodigital/bananaphone"><img src="media/bananaphone.jpg" alt="BananaPhone dictating in English with the language coach"></a><br><sub><b><a href="https://github.com/cascodigital/bananaphone">BananaPhone 4</a></b>: speech in Portuguese, Spanish or English turned into polished text and Jira notes, with a language coach.</sub></td>
@@ -41,7 +41,7 @@ Real screens from projects in daily use.
 
 **[groupie](https://github.com/cascodigital/groupie)**: the now playing screen at the top. Album covers from ListenBrainz, artist photos and one line of real trivia at a time, all from free and open sources. No install: one HTML page, with an optional companion for instant detection and player controls.
 
-**[skippy-tv](https://github.com/cascodigital/skippy-tv)**: the TV home screen above. Server-rendered Home Assistant and Plex cards, a camera player with about 1 s latency on weak boxes (hand-written MPEG-TS demuxer feeding hardware decode), and the same home served as a 4K web page on Hisense VIDAA sets. Everything house-specific lives in one `house.json`.
+**[skippy-tv](https://github.com/cascodigital/skippy-tv)**: the TV launcher above, the most starred repository here. Version 2.0 boots into Skippy Central (Plex and YouTube in one home, trailers behind the focused title, a House screen with live Home Assistant data and a screensaver). It also ships the classic starship-bridge home for Fire TV and Hisense VIDAA sets, and a camera player with about 1 s latency on weak boxes (hand-written MPEG-TS demuxer feeding hardware decode). Everything house-specific lives in one `house.json`.
 
 **[m365-admin-toolkit](https://github.com/cascodigital/m365-admin-toolkit)**: PowerShell scripts for the gaps the admin portals leave open. It correlates trace and quarantine data by MessageId, finds inbox rules that never run, diagnoses mailboxes whose archive is not freeing space, and resets Teams or the new Outlook with a plan-then-apply step. Scripts that change state simulate first by default.
 
@@ -76,7 +76,7 @@ Real screens from projects in daily use.
 
 | Repo | What it does |
 |---|---|
-| [skippy-tv](https://github.com/cascodigital/skippy-tv) | Android TV, Fire TV and Hisense VIDAA home screen with Home Assistant, Plex, live camera and solar energy |
+| [skippy-tv](https://github.com/cascodigital/skippy-tv) | TV launcher for Plex and YouTube with a House screen from Home Assistant (Android TV, Fire TV, Hisense VIDAA) |
 | [groupie](https://github.com/cascodigital/groupie) | Zune-inspired now playing screen for a TV, from ListenBrainz and open data |
 | [kittlerverse](https://github.com/cascodigital/kittlerverse) | Docker hosts rendered as an interactive galaxy with live telemetry and controls |
 | [aurora-sweep-watchface](https://github.com/cascodigital/aurora-sweep-watchface) | Wear OS watch face that follows the real sun, weather and season |
