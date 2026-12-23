@@ -17,8 +17,9 @@ My background is infrastructure, not software development. The projects here are
 
 ## For work
 
-- **[m365-admin-toolkit](https://github.com/cascodigital/m365-admin-toolkit)**: PowerShell scripts for Microsoft 365, Exchange Online and Windows administration
 - **[m365-report](https://github.com/cascodigital/m365-report)**: monthly health and security report for a Microsoft 365 tenant
+- **[m365-admin-toolkit](https://github.com/cascodigital/m365-admin-toolkit)**: PowerShell scripts for Microsoft 365, Exchange Online and Windows administration
+- **[popup-to-tab](https://github.com/cascodigital/popup-to-tab)**: Microsoft Edge extension that opens popup windows as tabs
 - **[the-guardian](https://github.com/cascodigital/the-guardian)**: SPF, DMARC and MX check for any domain ([try it](https://cascodigital.com.br/diagnostico), in Portuguese)
 - **[bananaphone](https://github.com/cascodigital/bananaphone)**: speech in Portuguese, Spanish or English turned into support replies and Jira notes
 
